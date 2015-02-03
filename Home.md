@@ -5,6 +5,9 @@
 
 
 # wish list
-* Authors' list
-** Authors' biography - linked from the authors' names `<a>`- **Who will compile the bio?** 
+* Authors' bios
+   * Replace the author link (from WP author's page to the biographies page) **in the EPUB stage**.
+
+`<p>By <a href="http://networkcultures.org/digitalpublishing/author/katiatruijen/" title="Posts by Katía Truijen">Katía Truijen</a>, December 7, 2014 at 3:33 pm.</p>`
+
 
