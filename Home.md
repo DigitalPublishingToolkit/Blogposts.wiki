@@ -5,5 +5,6 @@
 
 
 # wish list
-* Authors' biography - linked from the authors' names `<a>`- **Who will compile the bio?** 
+* Authors' list
+** Authors' biography - linked from the authors' names `<a>`- **Who will compile the bio?** 
 
