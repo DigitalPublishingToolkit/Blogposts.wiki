@@ -1,6 +1,18 @@
 # Issues
-* break after images - Images into figure with figcaption
+
 * order - the order follows the time of the posts. If it needs to be changed, the change has to happen on the WP dates of each posts.
+
+* NOTES ON EPUB DEVELOPMENT IN ADOBE INDESIGN CS6 - Link, ids,
+
+
+# Post processing
+* urlize
+* authors' bio
+
+# Style
+
+
+
 
 
 # wish list
