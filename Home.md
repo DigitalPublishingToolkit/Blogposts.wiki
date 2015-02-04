@@ -1,6 +1,6 @@
 # Issues
 
-* order - the order follows the time of the posts. If it needs to be changed, the change has to happen on the WP dates of each posts.
+* order - the order follows the time of the posts. EG: 06/12/2014 comes before 23/12/2014 - might have to do with no preceding 0 in single digit days.
 
 * NOTES ON EPUB DEVELOPMENT IN ADOBE INDESIGN CS6 - Link, ids,
 
