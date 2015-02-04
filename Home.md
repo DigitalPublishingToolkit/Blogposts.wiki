@@ -1,6 +1,5 @@
 # Issues
-* break after images
-* errors in post - Off the Press - John 
+* break after images - Images into figure with figcaption
 * order - the order follows the time of the posts. If it needs to be changed, the change has to happen on the WP dates of each posts.
 
 
